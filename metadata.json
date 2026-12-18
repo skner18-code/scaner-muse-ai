@@ -1,0 +1,7 @@
+{
+  "name": "Scaner Muse",
+  "description": "Estudio de arquitectura y desarrollo colaborativo con la familia Gemini para Henry Bojorquez y Scaner Muse.",
+  "icon": "/icon.webp",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

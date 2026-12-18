@@ -1,0 +1,240 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+
+  code, pre, kbd, samp {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@layer components {
+  .neon-bar-surface {
+    position: relative;
+    isolation: isolate;
+    background-color: rgba(255, 255, 255, 0.86);
+    border-color: rgba(14, 165, 233, 0.28);
+    backdrop-filter: blur(10px);
+  }
+
+  .dark .neon-bar-surface {
+    background-color: rgba(3, 12, 30, 0.48);
+    border-color: rgba(34, 211, 238, 0.48);
+    box-shadow:
+      0 0 20px -2px rgba(6, 182, 212, 0.3),
+      inset 0 0 14px rgba(14, 165, 233, 0.14);
+    backdrop-filter: blur(10px);
+  }
+
+  .dark .neon-bar-surface::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    background-image: url('/assets/aistudio/Screenshot_2026-11-03-23-24-06-94_40deb401b9ffe8e1df2f1cc5ba480b12_e4540e44_e4540e44.jpg');
+    background-position: center bottom;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.34;
+    -webkit-mask-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.95) 0%,
+      rgba(0, 0, 0, 0.55) 60%,
+      rgba(0, 0, 0, 0.12) 100%
+    );
+    mask-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.95) 0%,
+      rgba(0, 0, 0, 0.55) 60%,
+      rgba(0, 0, 0, 0.12) 100%
+    );
+  }
+
+  .neon-card-surface {
+    position: relative;
+    isolation: isolate;
+    background-color: rgba(255, 255, 255, 0.88);
+    border-color: rgba(14, 165, 233, 0.24);
+    backdrop-filter: blur(10px);
+  }
+
+  .dark .neon-card-surface {
+    background-color: rgba(3, 12, 28, 0.52);
+    border-color: rgba(34, 211, 238, 0.42);
+    box-shadow:
+      0 0 22px -4px rgba(6, 182, 212, 0.28),
+      inset 0 0 16px rgba(14, 165, 233, 0.12);
+    backdrop-filter: blur(10px);
+  }
+
+  .dark .neon-card-surface::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    background-image: url('/assets/aistudio/Screenshot_2026-11-03-23-24-06-94_40deb401b9ffe8e1df2f1cc5ba480b12_e4540e44_e4540e44.jpg');
+    background-position: center 94%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    opacity: 0.28;
+    -webkit-mask-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.95) 0%,
+      rgba(0, 0, 0, 0.48) 55%,
+      rgba(0, 0, 0, 0.08) 100%
+    );
+    mask-image: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.95) 0%,
+      rgba(0, 0, 0, 0.48) 55%,
+      rgba(0, 0, 0, 0.08) 100%
+    );
+  }
+
+  /* Matrix Neon Interactive Buttons (inspired by second attached screenshot) */
+  .neon-btn {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border: 1px solid rgba(16, 185, 129, 0.35);
+    background-color: rgba(255, 255, 255, 0.85);
+    color: #0f172a;
+    transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease, color 150ms ease;
+  }
+
+  .neon-btn:hover:not(:disabled) {
+    border-color: rgba(16, 185, 129, 0.7);
+  }
+
+  .dark .neon-btn {
+    background-color: rgba(3, 24, 16, 0.62);
+    border-color: rgba(34, 197, 94, 0.45);
+    color: #d1fae5;
+    box-shadow:
+      0 0 12px -4px rgba(16, 185, 129, 0.35),
+      inset 0 1px 0 rgba(110, 231, 183, 0.16);
+    backdrop-filter: blur(8px);
+  }
+
+  .dark .neon-btn::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    background-image: url('/assets/aistudio/Screenshot_2026-11-16-11-36-48-03_820b80da67ca34a12f493dfc8307f092_e3c11ca0.jpg');
+    background-position: center 74%;
+    background-size: 185% auto;
+    background-repeat: no-repeat;
+    opacity: 0.38;
+    transition: opacity 150ms ease;
+  }
+
+  .dark .neon-btn:hover:not(:disabled) {
+    border-color: rgba(74, 222, 128, 0.85);
+    color: #ecfdf5;
+    box-shadow:
+      0 0 18px -2px rgba(34, 197, 94, 0.5),
+      inset 0 1px 0 rgba(167, 243, 208, 0.25);
+  }
+
+  .dark .neon-btn:hover:not(:disabled)::before {
+    opacity: 0.56;
+  }
+
+  .neon-btn-active {
+    border-color: rgba(16, 185, 129, 0.7);
+    background-color: rgba(236, 253, 245, 0.95);
+    color: #065f46;
+  }
+
+  .dark .neon-btn-active {
+    background-color: rgba(6, 62, 42, 0.72);
+    border-color: rgba(74, 222, 128, 0.82);
+    color: #ecfdf5;
+    box-shadow:
+      0 0 18px -2px rgba(34, 197, 94, 0.55),
+      inset 0 0 12px rgba(52, 211, 153, 0.24);
+  }
+
+  .neon-btn-primary {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    border: 1px solid rgba(16, 185, 129, 0.8);
+    background-color: #059669;
+    color: #ffffff;
+    transition: border-color 150ms ease, box-shadow 150ms ease, filter 150ms ease;
+  }
+
+  .neon-btn-primary:hover:not(:disabled) {
+    filter: brightness(1.06);
+  }
+
+  .dark .neon-btn-primary {
+    background-color: rgba(6, 78, 54, 0.78);
+    border-color: rgba(74, 222, 128, 0.85);
+    color: #ecfdf5;
+    box-shadow:
+      0 0 20px -2px rgba(34, 197, 94, 0.55),
+      inset 0 1px 0 rgba(167, 243, 208, 0.3);
+    backdrop-filter: blur(8px);
+  }
+
+  .dark .neon-btn-primary::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    pointer-events: none;
+    background-image: url('/assets/aistudio/Screenshot_2026-11-16-11-36-48-03_820b80da67ca34a12f493dfc8307f092_e3c11ca0.jpg');
+    background-position: center 74%;
+    background-size: 185% auto;
+    background-repeat: no-repeat;
+    opacity: 0.48;
+    transition: opacity 150ms ease;
+  }
+
+  .dark .neon-btn-primary:hover:not(:disabled) {
+    border-color: rgba(134, 239, 172, 0.95);
+    box-shadow:
+      0 0 26px -2px rgba(74, 222, 128, 0.7),
+      inset 0 1px 0 rgba(209, 250, 229, 0.4);
+  }
+
+  .dark .neon-btn-primary:hover:not(:disabled)::before {
+    opacity: 0.65;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
