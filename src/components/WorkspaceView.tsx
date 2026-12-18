@@ -471,8 +471,8 @@ export function WorkspaceView({
             <span>Entrar a WWBookscaner</span>
             <ExternalLink className="w-3.5 h-3.5" />
           </a>
-          <span className="text-xs font-mono text-amber-600 dark:text-amber-300">
-            Editor en AI Studio · aún no publicado
+          <span className="text-xs font-mono text-emerald-600 dark:text-emerald-300">
+            Publicado · en línea
           </span>
         </div>
       </section>

@@ -114,13 +114,13 @@ export function WWBookscanerPromo() {
             <Sparkles className="w-3.5 h-3.5 text-cyan-300 shrink-0" />
             <span>Videoclip / Anuncio local animado (Canvas · CSS)</span>
             <span aria-hidden="true">·</span>
-            <span className="text-amber-300">Editor en AI Studio · aún no publicado</span>
+            <span className="text-emerald-300">Publicado · en línea</span>
           </div>
           <div className="text-sm font-semibold text-white truncate">
             WWBookscaner — Plataforma conectada del ecosistema SXcaner
           </div>
           <p className="text-xs text-slate-300 truncate">
-            Abre directamente el entorno de trabajo en Google AI Studio sin salir de tu flujo.
+            Accede directamente a la plataforma pública de WWBookscaner en línea en una pestaña nueva.
           </p>
         </div>
 

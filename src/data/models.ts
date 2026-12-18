@@ -11,8 +11,7 @@ import type {
 
 export const DEFAULT_FREE_MODEL_ID: GeminiModelId = 'gemini-3.1-flash-lite';
 
-export const WWBOOKSCANER_DOOR_URL =
-  'https://aistudio.google.com/apps/eeb06a01-7c17-4c58-bfe8-74339089b33e?showPreview=true';
+export const WWBOOKSCANER_DOOR_URL = 'https://wwbookscaner-search.ai.studio';
 
 export const ACTIVE_CHAT_MODELS: Array<{
   id: GeminiModelId;
@@ -91,7 +90,7 @@ export const SXCANER_ECOSYSTEM_DOORS: SxcanerDoor[] = [
     id: 'door-wwbookscaner',
     name: 'WWBookscaner',
     url: WWBOOKSCANER_DOOR_URL,
-    note: 'Editor en AI Studio · aún no publicado',
+    note: 'Publicado · en línea',
   },
 ];
 
